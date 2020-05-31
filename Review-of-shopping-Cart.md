@@ -1,5 +1,5 @@
 # shopping cart /website:
- ### shopping cart/website is a platform where Shopping cart software combines standalone applications  that streamline web buyers’ experience, and make it possible to select and reserve items for purchase before moving to check out. It has become an indispensable tool in this age of the Internet, when online shopping has become a preferred method of acquiring goods and services. Both vendors and buyers depend on such services to close successful deals.
+ shopping cart/website is a platform where Shopping cart software combines standalone applications  that streamline web buyers’ experience, and make it possible to select and reserve items for purchase before moving to check out. It has become an indispensable tool in this age of the Internet, when online shopping has become a preferred method of acquiring goods and services. Both vendors and buyers depend on such services to close successful deals.
  # Available Features:
 ## search for desired products:
 Can search for products which you like.
